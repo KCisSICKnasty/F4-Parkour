@@ -1,7 +1,4 @@
--- Multi-runtime build: one DLL supports OG, NG, and AE.
--- Uses the same CommonLibF4 fork FPGunplayOverhaul builds against
--- (referenced in place — keep the two checkouts side by side).
-includes("../FPGunplayOverhaul/lib/commonlibf4")
+includes("../DCCStudios__commonlibf4")
 
 set_project("F4Parkour")
 set_version("1.0.0")
